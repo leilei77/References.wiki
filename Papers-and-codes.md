@@ -1,2 +1,2 @@
-1. Cross-lingual Language Model Pretraining(Lample:2019tg)[XLM](https://github.com/facebookresearch/XLM)  
-2. BERTSCORE: EVALUATING TEXT GENERATION WITH BERT(Zhang:2019th) [bert_score](https://github.com/Tiiiger/bert_score)  
+1. Lample:2019tg [Cross-lingual Language Model Pretraining](http://arxiv.org/abs/1901.07291v1)｜[XLM](https://github.com/facebookresearch/XLM)  
+2. Zhang:2019th [BERTSCORE: EVALUATING TEXT GENERATION WITH BERT](http://arxiv.org/abs/1904.09675v2) | [bert_score](https://github.com/Tiiiger/bert_score)  
